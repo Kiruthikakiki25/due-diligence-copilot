@@ -129,6 +129,3 @@ To use a different PDF, replace the file in `data/`, delete the `db/` folder and
 - Comparison of answer models on the test set
 - Support for multiple documents
 
-## License
-
-Add a license of your choice (for example MIT) before sharing widely. The Infosys annual report is a public document owned by Infosys and is not included in this repository.
