@@ -22,20 +22,20 @@ A retrieval-augmented generation (RAG) app that answers questions about a compan
 
 ```mermaid
 flowchart LR
-    A[PDF] --> B[Load pages]
-    B --> C[Chunk + table headers + basis label]
-    C --> D[Embed]
-    D --> E[(ChromaDB)]
-    Q[Question] --> R[Query rewrite]
-    R --> S[Semantic search]
-    R --> K[BM25 keyword search]
+    A["PDF"] --> B["Load pages"]
+    B --> C["Chunk, table headers, basis label"]
+    C --> D["Embed"]
+    D --> E[("ChromaDB")]
+    Q["Question"] --> R["Query rewrite"]
+    R --> S["Semantic search"]
+    R --> K["BM25 keyword search"]
     E --> S
-    S --> F[Rank fusion]
+    S --> F["Rank fusion"]
     K --> F
-    F --> X[Cross-encoder rerank]
-    X --> G[LLM answer with citations]
-    G --> V[Number check]
-    V --> U[Answer + sources]
+    F --> X["Cross-encoder rerank"]
+    X --> G["LLM answer with citations"]
+    G --> V["Number check"]
+    V --> U["Answer and sources"]
 ```
 
 **Indexing (once):** load PDF page by page, chunk the text (about 1,000 characters with overlap), re-attach table headers, label each chunk as standalone or consolidated, embed, and store in ChromaDB.
