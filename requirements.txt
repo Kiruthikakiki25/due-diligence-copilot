@@ -1,0 +1,7 @@
+torch>=2.8.0
+pypdf
+sentence-transformers
+chromadb
+rank-bm25
+groq
+python-dotenv
