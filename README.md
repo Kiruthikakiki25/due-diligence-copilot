@@ -7,7 +7,19 @@ A retrieval-augmented generation (RAG) app that answers questions about a compan
 
 > Answers are generated from the report and can be wrong. Every answer cites its pages so it can be verified. This is a research assistant, not a source of truth.
 
-<!-- Add screenshots here, for example: ![App screenshot](images/app.png) -->
+## Screenshots
+
+**Home page**
+
+<img src="images/home.jpeg" width="800" alt="Home page of the Due Diligence Copilot">
+
+**Answer with page citation and source text**
+
+<img src="images/answer.jpeg" width="800" alt="Answer with page citation and source text">
+
+**Sample due diligence report**
+
+<img src="images/report.jpeg" width="800" alt="Sample due diligence report">
 
 ## What it does
 
